@@ -1,0 +1,1 @@
+Coloque aqui o arquivo <nome_do_projeto>.pbip e as pastas associadas (.Report e .SemanticModel).

@@ -1,0 +1,7 @@
+# Power BI
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Sistema
+.DS_Store
+Thumbs.db
